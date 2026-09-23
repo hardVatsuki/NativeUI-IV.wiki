@@ -2,7 +2,7 @@
 Visual Studio (NativeUI IV was compiled with 2019 version)  
 Grand Theft Auto IV: The Complete Edition (1.2.0.59)  
 [ScriptHookDotNet](https://www.nexusmods.com/gta4/mods/1217) by [Priler](https://github.com/Priler)  
-[NativeUI IV](https://www.nexusmods.com/gta4/mods/1217)
+[NativeUI IV](https://www.nexusmods.com/gta4/mods/1455)
 
 ## References
 You need to add references before you can make your own menu. In Visual Studio, at the panel on the right, right click References -> Add Reference... -> Browse... and select 2 .dll files - **ScriptHookDotNet.dll** inside of ScriptHookDotNet\scripts\for Developers\bin and **NativeUI.net.dll**.
